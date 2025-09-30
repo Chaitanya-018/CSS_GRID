@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid_template_2</title>
+    <style>
+        *{
+            margin: 0;
+        }
+        .parent{
+            width: 100%;
+            display: grid;
+            height: 90vh;
+            gap: 10px;
+            grid-template-rows:repeat(5,138px);
+            grid-template-areas:
+            'img1 img2 img3 img3'
+            'img4 img2 img5 img6'
+            'img7 img7 img8 img6'
+            'img9 img10 img11 img12'
+            'img13 img14 img14 img12';
+        }
+        .parent>img{
+            width: 100%;
+            object-fit: fill;
+            height: 100%;
+        }
+      
+
+        .img1{
+            grid-area: img1;
+        }
+         .img2{
+            grid-area: img2;
+        }
+         .img3{
+            grid-area: img3;
+        }
+         .img4{
+            grid-area: img4;
+        }
+         .img5{
+            grid-area: img5;
+        }
+         .img6{
+            grid-area: img6;
+        }
+         .img7{
+            grid-area: img7;
+        }
+         .img8{
+            grid-area: img8;
+        }
+         .img9{
+            grid-area: img9;
+        }
+        .img10{
+            grid-area: img10;
+        }
+         .img11{
+            grid-area: img11;
+        }
+         .img12{
+            grid-area: img12;
+        }
+         .img13{
+            grid-area: img13;
+        }
+         .img14{
+            grid-area: img14;
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <div class="parent">
+    <img src="https://assets.science.nasa.gov/dynamicimage/assets/science/psd/lunar-science/2023/08/s2-1280.jpg" alt="moon surface" class="img1">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcfohh1rfal741g_eRq6OEHPweyzZXixRNlQ&s" alt="sunset" class="img2">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtar0SAf3TzYdc1KbOD73OjxLjom9KWE-NIA&s" alt="city" class="img3">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWvljnQJ6BATssHUMUMYUlU4sTPtql1lSmJQ&s" alt="cap girl" class="img4">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzqW5zIX94Qz72tTPl0DUTKRACUvTcwkwVOg&s" alt="nature" class="img5">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcST2dBj2RIsvh4bcDBTPVQRge9-EUb1WjjFSg&s" alt="goat" class="img6">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThC3rbdiIhAe_4L-OME7LBRnhvAvsfAznoJQ&s" alt="city" class="img7">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN-1sLcdkX3ViWJxeQALoCLpf8eIlqzXQE9g&s" alt="hot air balloon" class="img8">
+    <img src="https://d3sftlgbtusmnv.cloudfront.net/blog/wp-content/uploads/2024/08/Vizianagaram-Waterfalls-cp-840x425.jpg" alt="waterfalls" class="img9">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRUOHeWiqFBLyFuJEYAPs5IGzpr3GkTb6woRA&s" alt="shoe" class="img10">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTzR3iEIUu8tyZE1W529kr3jCxD-n4jEEhFAQ&s" alt="mountains" class="img11">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXiVImmy4CQIyfoDKkbmVvx1qV0eqsvJKHnA&s" alt="tower" class="img12">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFNJXVuNJIALmO0G7C1ZohycaretrpKTqGjQ&s" alt="ice" class="img13">
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ15XEs8YCPM7rkMn6JRfjzCMsBmXj63_dF-g&s" alt="ice mountains" class="img14">
+    </div>
+</body>
+</html>
